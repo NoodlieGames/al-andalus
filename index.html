@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>موسوعة حضارة الأندلس الإسلامية</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+--andalus-green: #064e3b;
+--andalus-gold: #b45309;
+--andalus-cream: #fef3c7;
+}
+body {
+font-family: 'Amiri', serif;
+background-color: var(--andalus-green);
+background-image: url("https://www.transparenttextures.com/patterns/arabesque.png");
+color: var(--andalus-cream);
+overflow: hidden;
+}
+h1, h2, h3 {
+font-family: 'Aref+Ruqaa', serif;
+}
+.slide {
+display: none;
+opacity: 0;
+transform: translateY(20px);
+transition: all 0.8s ease-out;
+}
+.slide.active {
+display: flex;
+opacity: 1;
+transform: translateY(0);
+}
+.arch-frame {
+border: 10px double var(--andalus-gold);
+border-radius: 60px 60px 5px 5px;
+background: rgba(6, 78, 59, 0.95);
+box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+max-height: 85vh;
+width: 95%;
+overflow-y: auto;
+}
+.image-placeholder {
+width: 100%;
+height: 250px;
+background-size: cover;
+background-position: center;
+border: 3px solid var(--andalus-gold);
+border-radius: 15px;
+margin-bottom: 25px;
+}
+.andalus-btn {
+background: var(--andalus-gold);
+color: var(--andalus-cream);
+border: 2px solid var(--andalus-gold);
+transition: all 0.3s;
+}
+.andalus-btn:hover {
+background: transparent;
+color: var(--andalus-gold);
+}
+/* Scrollbar custom */
+.arch-frame::-webkit-scrollbar { width: 8px; }
+.arch-frame::-webkit-scrollbar-track { background: var(--andalus-green); }
+.arch-frame::-webkit-scrollbar-thumb { background: var(--andalus-gold); border-radius: 10px; }
+p {
+margin-bottom: 1.5rem;
+text-align: justify;
+}
+</style>
+</head>
+<body class="h-screen w-screen flex flex-col items-center justify-center relative p-4">
+
+<!-- Slide 0: Introduction -->
+<div id="slide0" class="slide active flex-col items-center justify-center text-center w-full max-w-5xl">
+<div class="arch-frame p-8 md:p-12">
+<h1 class="text-5xl md:text-6xl font-bold mb-4 text-yellow-500">تاريخ الأندلس الإسلامي</h1>
+<h3 class="text-2xl mb-6">بوابة الحضارة في أوروبا</h3>
+<div class="text-xl leading-relaxed mb-8 text-right">
+<p>
+تعتبر الأندلس واحدة من أزهى الحقب في التاريخ الإسلامي والبشري على حد سواء. هي المنطقة التي نعرفها اليوم بإسبانيا والبرتغال، ولكنها كانت لقرون طويلة مركزاً عالمياً للإشعاع الحضاري. بدأ الوجود الإسلامي فيها في القرن الثاني الهجري واستمر حتى نهاية القرن التاسع الهجري، وهي فترة زمنية طويلة تزيد عن ثمانمائة عام.
+</p>
+<p>
+في هذا العرض التعليمي، سنبحر في رحلة زمنية مقسمة إلى ثلاثة فصول رئيسية؛ تبدأ بعبور الفاتحين الأوائل في العصر الأموي وتأسيس الدولة، ثم ننتقل إلى العصر الذهبي حيث بلغت الحضارة ذروتها في العلوم والفنون والعمارة، وأخيراً نصل إلى الفصل الحزين الذي شهد تفرق الكلمة وسقوط المدن الكبرى حتى رحيل المسلمين النهائي. الهدف من هذا العرض هو تقديم صورة واضحة ومبسطة لطلابنا عن إرث أجدادهم الذي لا يزال العالم يدرسه ويفتخر به حتى اليوم.
+</p>
+</div>
+<button onclick="nextSlide()" class="andalus-btn px-12 py-3 rounded-full text-2xl font-bold">ابدأ الرحلة التاريخية</button>
+</div>
+</div>
+
+<!-- Slide 1: The Beginning -->
+<div id="slide1" class="slide flex-col items-center justify-center text-center w-full max-w-5xl">
+<div class="arch-frame p-8 md:p-12">
+<div class="image-placeholder" style="background-image: url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgwZ8PkxFeyK-ka214dsMyzFWkzngBq5sWL_qyCRgBrSMRXeXpQJy17lGdv7NApPOduBIXW3HofWrwgoNElsPa4s4Y9HuFNBRi00oMUtcBu-2YcpjJrCLAGLfagfOiOV7SkNXqUS18Jcw0juz2pzUm2F3kbzUxzUwycyTLE0NqgWJBJdoCXqX2SnLSWFU/s1200-rw/-andalusia.webp');"></div>
+<h2 class="text-4xl font-bold mb-6 text-yellow-500">الفصل الأول:الفتح الأموي</h2>
+<div class="text-right space-y-4 text-lg md:text-xl leading-loose">
+<p>
+بدأت قصة الأندلس في عام 92 هجري (الموافق لـ 711 ميلادي) خلال عهد الخليفة الأموي الوليد بن عبد الملك. كانت الانطلاقة من شمال إفريقيا، حيث كلف والي القيروان "موسى بن نصير" القائد الشجاع "طارق بن زياد" بقيادة جيش قوامه سبعة آلاف جندي لفتح شبه جزيرة أيبيريا. عبر طارق البحر ونزل عند الجبل الذي يحمل اسمه اليوم (جبل طارق)، وهناك واجه جيش القوط بقيادة ملكهم "لذريق" في معركة "وادي لكة" العظيمة. حقق المسلمون نصراً ساحقاً رغم قلة عددهم، مما فتح الطريق أمامهم لنشر الإسلام في أرجاء البلاد.
+</p>
+<p>
+بعد نجاح الفتح الأولي، لحق موسى بن نصير بطارق بن زياد، واستكملا معاً فتح المدن الكبرى مثل قرطبة، وإشبيلية، وطليطلة. لم يكن الفتح عسكرياً فحسب، بل كان فتحاً إنسانياً؛ حيث عامل المسلمون سكان البلاد بعدل وتسامح، فسمحوا لهم بممارسة شعائرهم الدينية، مما دفع الكثيرين للترحيب بهم. استمرت الأندلس في البداية كولاية تابعة للخلافة الأموية في دمشق، وكان يحكمها ولاة يرسلهم الخليفة.
+</p>
+<p>
+التحول الأكبر حدث عام 138 هـ، بعد سقوط الدولة الأموية في المشرق على يد العباسيين. نجا شاب أموي ذكي وطموح يدعى "عبد الرحمن بن معاوية" من الموت، وقطع رحلة شاقة عبر الصحراء حتى وصل إلى الأندلس. هناك، استطاع بذكائه وحكمته توحيد القبائل المتنازعة وتأسيس "إمارة قرطبة" المستقلة. لُقب بـ "عبد الرحمن الداخل" أو "صقر قريش"، وهو الرجل الذي وضع حجر الأساس للدولة الأموية الأندلسية التي أصبحت لاحقاً واحدة من أقوى القوى العالمية. في عهده وعهد خلفائه، بدأت البلاد تنعم بالاستقرار والوحدة، وبدأت ملامح الشخصية الأندلسية الفريدة في الظهور، حيث اختلطت الثقافة العربية والبربرية بالثقافة المحلية لإنتاج مجتمع حيوي ومبدع.
+</p>
+</div>
+<div class="flex justify-between w-full mt-8">
+<button onclick="prevSlide()" class="text-yellow-500 hover:underline">السابق</button>
+<button onclick="nextSlide()" class="andalus-btn px-8 py-2 rounded-full">الفصل التالي</button>
+</div>
+</div>
+</div>
+
+<!-- Slide 2: The Golden Age -->
+<div id="slide2" class="slide flex-col items-center justify-center text-center w-full max-w-5xl">
+<div class="arch-frame p-8 md:p-12">
+<div class="image-placeholder" style="background-image: url('https://alarabialqadeem.com/wp-content/uploads/2023/08/Islamic-civilization.jpg');"></div>
+<h2 class="text-4xl font-bold mb-6 text-yellow-500">الفصل الثاني: العصر الذهبي</h2>
+<div class="text-right space-y-4 text-lg md:text-xl leading-loose">
+<p>
+بلغت الأندلس ذروة مجدها في عهد "عبد الرحمن الناصر" وابنه "الحكم المستنصر" في القرن الرابع الهجري. في هذه الفترة، أعلنت الأندلس نفسها "خلافة" مستقلة، وأصبحت مدينة قرطبة منافسة لبغداد والقسطنطينية كأعظم عواصم العالم. كانت قرطبة مدينة العجائب؛ فقد كانت شوارعها مرصوفة ومضاءة بالقناديل ليلاً لمسافة فراسخ، في وقت كانت فيه باريس ولندن غارقة في الأوحال والظلام. كانت تضم مئات المساجد، والحمامات العامة، والمستشفيات المتقدمة، والمكتبات التي احتوت على أكثر من 400 ألف كتاب، وهو رقم مذهل في ذلك الزمان.
+</p>
+<p>
+لم يقتصر الازدهار على الرفاهية، بل كانت الأندلس مختبراً عالمياً للعلوم. هنا ظهر "عباس بن فرناس"، الحكيم الذي لم يكتفِ بصناعة الزجاج الشفاف والساعات المعقدة، بل كان أول إنسان في التاريخ يحاول الطيران باستخدام أجنحة صنعها بنفسه، ممهداً الطريق لعلوم الطيران الحديثة. وفي الطب، برز "أبو القاسم الزهراوي"، الذي يعتبر "أبو الجراحة"؛ حيث اخترع مئات الأدوات الجراحية التي لا تزال تُستخدم أشكالها حتى اليوم، وكتب موسوعة طبية ظلت تُدرس في جامعات أوروبا لعدة قرون. وفي الفلك والرياضيات، طور علماء الأندلس الأسطرلاب والجداول الرياضية التي ساعدت البحارة لاحقاً في اكتشاف العالم.
+</p>
+<p>
+أما العمارة، فكانت تحفة فنية تتحدث عن نفسها. مسجد قرطبة الكبير بأعمدته الرخامية وأقواسه الحمراء والبيضاء يعكس دقة الهندسة الإسلامية. كما بنيت مدينة "الزهراء" التي كانت تمثل قمة الترف والرقي المعماري. ما يميز هذا العصر هو "التعايش"؛ فقد كان المسلمون والمسيحيون واليهود يعملون جنباً إلى جنب في الترجمة والبحث العلمي والتجارة، مما أدى إلى انتقال المعارف العربية إلى اللغة اللاتينية، ومن ثم إلى بقية أوروبا. هذا التبادل الثقافي كان المحرك الرئيسي لما عُرف لاحقاً بعصر النهضة الأوروبية. لقد كانت الأندلس في عصرها الذهبي ليست مجرد دولة، بل كانت حلماً جميلاً يجسد أفضل ما يمكن أن تقدمه الحضارة الإنسانية من علم وتسامح وجمال.
+</p>
+</div>
+<div class="flex justify-between w-full mt-8">
+<button onclick="prevSlide()" class="text-yellow-500 hover:underline">السابق</button>
+<button onclick="nextSlide()" class="andalus-btn px-8 py-2 rounded-full">الفصل الأخير</button>
+</div>
+</div>
+</div>
+
+<!-- Slide 3: The End -->
+<div id="slide3" class="slide flex-col items-center justify-center text-center w-full max-w-5xl">
+<div class="arch-frame p-8 md:p-12">
+<div class="image-placeholder" style="background-image: url('https://almosaferspain.net/wp-content/uploads/2023/10/granada-2-1024x773.webp');"></div>
+<h2 class="text-4xl font-bold mb-6 text-red-500">الفصل الثالث: التفكك ورحيل الشمس عن الأندلس</h2>
+<div class="text-right space-y-4 text-lg md:text-xl leading-loose">
+<p>
+لكل بداية نهاية، وبداية النهاية للأندلس كانت عندما تسلل الوهن والفرقة إلى صفوف المسلمين. بعد سقوط الخلافة الأموية القوية في قرطبة، تمزقت الدولة إلى أكثر من عشرين دويلة صغيرة عُرفت بـ <strong>"دول ملوك الطوائف"</strong>. بدأ حكام هذه الدويلات يتنافسون فيما بينهم، وللأسف وصل الأمر ببعضهم إلى الاستعانة بالأعداء ضد إخوانهم. هذا التفكك أغرى الملوك المسيحيين في الشمال بالهجوم لاستعادة الأراضي، فبدأت المدن الكبرى تسقط واحدة تلو الأخرى؛ سقطت طليطلة عام 1085م، ثم تبعتها قرطبة وإشبيلية وبلنسية بعد حروب طويلة ومريرة.
+</p>
+<p>
+رغم محاولات الإنقاذ التي جاءت من المغرب العربي على يد "المرابطين" بقيادة يوسف بن تاشفين، ثم "الموحدين"، إلا أن التراجع كان مستمراً. انحصر الوجود الإسلامي في النهاية في مملكة صغيرة في الجنوب هي "مملكة غرناطة". هناك، استطاع بنو الأحمر الحفاظ على الحكم لمدة قرنين ونصف، وبنوا "قصر الحمراء" الشهير، الذي يقف اليوم كشاهد صامت على عبقرية المعماري الأندلسي في آخر أيام مجده. كانت غرناطة تعيش صراعاً داخلياً مريراً بين أفراد الأسرة الحاكمة، في وقت كانت فيه الممالك المسيحية (قشتالة وأرغون) تتوحد بزواج الملكة إيزابيلا والملك فرديناند.
+</p>
+<p>
+في عام 897 هـ (1492 م)، اشتد الحصار على غرناطة حتى نفد الطعام والذخيرة. اضطر الملك "أبو عبد الله الصغير" لتوقيع معاهدة استسلام لتجنيب السكان القتل. وفي مشهد تاريخي حزين، خرج الملك من قصره وسلم مفاتيح المدينة للملكين الكاثوليكيين. وعندما وقف على تلة مطلة على المدينة ليلقي نظرة الوداع الأخيرة، بكى بحرقة، فقالت له أمه عائشة الحرة كلمتها التاريخية المؤلمة: "ابكِ مثل النساء ملكاً مضاعاً، لم تحافظ عليه مثل الرجال". برحيل المسلمين، لم تنتهِ ذكراهم، فقد تركوا وراءهم لغة، وعمارة، وعلوم، وعادات لا تزال محفورة في قلب إسبانيا وأوروبا حتى يومنا هذا، تذكر العالم بأسره بأن "الأندلس" كانت يوماً ما جنة الله على الأرض.
+</p>
+</div>
+<div class="flex justify-between w-full mt-8">
+<button onclick="prevSlide()" class="text-yellow-500 hover:underline">السابق</button>
+<button onclick="resetSlides()" class="andalus-btn px-8 py-2 rounded-full">العودة للبداية</button>
+</div>
+</div>
+</div>
+
+<!-- Progress Indicators -->
+<div class="absolute bottom-6 flex gap-3">
+<div id="dot0" class="w-3 h-3 rounded-full bg-yellow-500"></div>
+<div id="dot1" class="w-3 h-3 rounded-full bg-gray-600"></div>
+<div id="dot2" class="w-3 h-3 rounded-full bg-gray-600"></div>
+<div id="dot3" class="w-3 h-3 rounded-full bg-gray-600"></div>
+</div>
+
+<script>
+let currentSlide = 0;
+const totalSlides = 4;
+
+function updateSlides() {
+for (let i = 0; i < totalSlides; i++) {
+const s = document.getElementById('slide' + i);
+const d = document.getElementById('dot' + i);
+s.classList.remove('active');
+d.classList.replace('bg-yellow-500', 'bg-gray-600');
+}
+document.getElementById('slide' + currentSlide).classList.add('active');
+document.getElementById('dot' + currentSlide).classList.replace('bg-gray-600', 'bg-yellow-500');
+// Scroll to top of the frame when changing slides
+const activeFrame = document.querySelector('#slide' + currentSlide + ' .arch-frame');
+if(activeFrame) activeFrame.scrollTop = 0;
+}
+
+function nextSlide() { if (currentSlide < totalSlides - 1) { currentSlide++; updateSlides(); } }
+function prevSlide() { if (currentSlide > 0) { currentSlide--; updateSlides(); } }
+function resetSlides() { currentSlide = 0; updateSlides(); }
+
+document.addEventListener('keydown', (e) => {
+if (e.key === 'ArrowLeft') nextSlide();
+if (e.key === 'ArrowRight') prevSlide();
+});
+</script>
+</body>
+</html>
